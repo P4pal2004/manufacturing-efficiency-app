@@ -35,4 +35,5 @@ This project predicts manufacturing efficiency using machine learning.
 \## How to Run
 
 streamlit run app.py
+https://manufacturing-efficiency-app-c8bgixbwjwr2uagf23r9it.streamlit.app
 
